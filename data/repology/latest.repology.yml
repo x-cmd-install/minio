@@ -26,6 +26,19 @@
   status: untrusted
   licenses:
     - Proprietary
+- repo: aur
+  srcname: minio
+  binname: minio
+  visiblename: minio
+  version: 2025.10.15
+  origversion: 2025.10.15-1
+  status: incorrect
+  summary: Object storage server compatible with Amazon S3
+  maintainers:
+    - fallback-mnt-aur@repology
+  licenses:
+    - AGPL-3.0-or-later
+  vulnerable: true
 - repo: alpine_3_17
   subrepo: community
   srcname: minio
@@ -312,19 +325,6 @@
   categories:
     - System/Servers
   vulnerable: true
-- repo: aur
-  srcname: minio
-  binname: minio
-  visiblename: minio
-  version: 2025.10.15
-  origversion: 2025.10.15-1
-  status: incorrect
-  summary: Object storage server compatible with Amazon S3
-  maintainers:
-    - fallback-mnt-aur@repology
-  licenses:
-    - AGPL-3.0-or-later
-  vulnerable: true
 - repo: artix
   subrepo: world
   srcname: minio
@@ -337,25 +337,12 @@
   licenses:
     - AGPL-3.0-or-later
   vulnerable: true
-- repo: nix_stable_25_11
-  srcname: minio
-  visiblename: minio
-  version: 2025-10-15T17-29-55Z
-  origversion: null
-  status: newest
-  summary: S3-compatible object storage server
-  maintainers:
-    - pascal.bach@nextrem.ch
-    - xiaoyin_c@qq.com
-  licenses:
-    - AGPL-3.0-or-later
-  vulnerable: true
 - repo: freebsd
   srcname: www/minio
   binname: minio
   visiblename: www/minio
   version: 2025-10-15T17-29-55Z
-  origversion: 2025.10.15.17.29.55_17
+  origversion: 2025.10.15.17.29.55_18
   status: newest
   summary: Amazon S3 compatible object storage server
   maintainers:
@@ -492,6 +479,19 @@
   summary: S3-compatible object storage server
   maintainers:
     - pascal.bach@nextrem.ch
+  licenses:
+    - AGPL-3.0-or-later
+  vulnerable: true
+- repo: nix_stable_25_11
+  srcname: minio
+  visiblename: minio
+  version: 2025-10-15T17-29-55Z
+  origversion: null
+  status: newest
+  summary: S3-compatible object storage server
+  maintainers:
+    - pascal.bach@nextrem.ch
+    - xiaoyin_c@qq.com
   licenses:
     - AGPL-3.0-or-later
   vulnerable: true
