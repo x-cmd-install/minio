@@ -32,8 +32,8 @@ x install minio
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Maintained** (0/10) — project is archived
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -48,7 +48,7 @@ x install minio
 
 ## 流行度
 
-- **Star**: 61,271 · **Fork**: 8,389 · **开放 issue**: 7,884 · **贡献者**: 500
+- **Star**: 61,283 · **Fork**: 8,393 · **开放 issue**: 7,884 · **贡献者**: 500
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install minio
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-05 | 0 | 0 | 8 | 4 | 4 | 2 |
-| last720d | 2024-12-10 | 18 | 172 | 33 | 324 | 30 | 223 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-06 | 0 | 0 | 8 | 3 | 4 | 2 |
+| last720d | 2024-12-11 | 18 | 170 | 33 | 322 | 30 | 222 |
 
 ## 改进这些数据
 
@@ -74,4 +74,4 @@ minio 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T09:38:26Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T18:29:33Z._
