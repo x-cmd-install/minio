@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 61,220 · **Forks**: 8,438 · **Open issues**: 7,884 · **Contributors**: 498
+- **Stars**: 61,229 · **Forks**: 8,439 · **Open issues**: 7,884 · **Contributors**: 498
 
 ## Totals (cumulative)
 
@@ -58,22 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-25 | 0 | 0 | 8 | 1 | 4 | 2 |
-| last720d | 2024-12-30 | 16 | 159 | 31 | 306 | 30 | 203 |
-
-## Distribution status
-
-Reported by **49** distros on [repology.org](https://repology.org/project/minio). **6** are ✅ on the latest upstream release, **27** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `HEAD` | 🔄 rolling |
-| Void | `2021.04.06` | ⚠️ outdated |
-| Alpine edge | `0.20251015.172955` | ⚠️ outdated |
+| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-22 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-24 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-26 | 0 | 0 | 8 | 1 | 3 | 2 |
+| last720d | 2024-12-31 | 16 | 159 | 31 | 306 | 30 | 203 |
 
 ## Improve this data
 
@@ -84,4 +74,4 @@ Install metadata for minio lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:33:04Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:07:49Z._
