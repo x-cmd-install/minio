@@ -26,6 +26,18 @@
   status: untrusted
   licenses:
     - Proprietary
+- repo: nix_stable_24_11
+  srcname: minio
+  visiblename: minio
+  version: 2024-09-22T00-33-43Z
+  origversion: null
+  status: outdated
+  summary: S3-compatible object storage server
+  maintainers:
+    - pascal.bach@nextrem.ch
+  licenses:
+    - AGPL-3.0-or-later
+  vulnerable: true
 - repo: alpine_3_18
   subrepo: community
   srcname: minio
@@ -138,158 +150,6 @@
   licenses:
     - AGPL-3.0-or-later
   vulnerable: true
-- repo: alpine_3_22
-  subrepo: community
-  srcname: minio
-  binname: minio
-  visiblename: minio
-  version: 0.20250524.170830
-  origversion: 0.20250524.170830-r5
-  status: outdated
-  summary: Open source object storage server compatible with Amazon S3
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - AGPL-3.0-or-later
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: community
-  srcname: minio
-  binname: minio-openrc
-  visiblename: minio-openrc
-  version: 0.20250524.170830
-  origversion: 0.20250524.170830-r5
-  status: outdated
-  summary: Open source object storage server compatible with Amazon S3 (OpenRC init scripts)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - AGPL-3.0-or-later
-  vulnerable: true
-- repo: alpine_3_23
-  subrepo: community
-  srcname: minio
-  binname: minio
-  visiblename: minio
-  version: 0.20251015.172955
-  origversion: 0.20251015.172955-r6
-  status: outdated
-  summary: Open source object storage server compatible with Amazon S3
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - AGPL-3.0-or-later
-  vulnerable: true
-- repo: artix
-  subrepo: world
-  srcname: minio
-  binname: minio
-  visiblename: minio
-  version: 2025.10.15
-  origversion: 2025.10.15-1
-  status: incorrect
-  summary: Object storage server compatible with Amazon S3
-  licenses:
-    - AGPL-3.0-or-later
-  vulnerable: true
-- repo: alpine_3_23
-  subrepo: community
-  srcname: minio
-  binname: minio-openrc
-  visiblename: minio-openrc
-  version: 0.20251015.172955
-  origversion: 0.20251015.172955-r6
-  status: outdated
-  summary: Open source object storage server compatible with Amazon S3 (OpenRC init scripts)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - AGPL-3.0-or-later
-  vulnerable: true
-- repo: alpine_3_24
-  subrepo: community
-  srcname: minio
-  binname: minio
-  visiblename: minio
-  version: 0.20251015.172955
-  origversion: 0.20251015.172955-r8
-  status: outdated
-  summary: Open source object storage server compatible with Amazon S3
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - AGPL-3.0-or-later
-  vulnerable: true
-- repo: alpine_3_24
-  subrepo: community
-  srcname: minio
-  binname: minio-openrc
-  visiblename: minio-openrc
-  version: 0.20251015.172955
-  origversion: 0.20251015.172955-r8
-  status: outdated
-  summary: Open source object storage server compatible with Amazon S3 (OpenRC init scripts)
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - AGPL-3.0-or-later
-  vulnerable: true
-- repo: alpine_3_25
-  subrepo: community
-  srcname: minio
-  binname: minio
-  visiblename: minio
-  version: 0.20251015.172955
-  origversion: 0.20251015.172955-r8
-  status: outdated
-  summary: Open source object storage server compatible with Amazon S3
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - AGPL-3.0-or-later
-  vulnerable: true
-- repo: alpine_3_25
-  subrepo: community
-  srcname: minio
-  binname: minio-openrc
-  visiblename: minio-openrc
-  version: 0.20251015.172955
-  origversion: 0.20251015.172955-r8
-  status: outdated
-  summary: Open source object storage server compatible with Amazon S3 (OpenRC init scripts)
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - AGPL-3.0-or-later
-  vulnerable: true
-- repo: alpine_edge
-  subrepo: community
-  srcname: minio
-  binname: minio
-  visiblename: minio
-  version: 0.20251015.172955
-  origversion: 0.20251015.172955-r8
-  status: outdated
-  summary: Open source object storage server compatible with Amazon S3
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - AGPL-3.0-or-later
-  vulnerable: true
-- repo: alpine_edge
-  subrepo: community
-  srcname: minio
-  binname: minio-openrc
-  visiblename: minio-openrc
-  version: 0.20251015.172955
-  origversion: 0.20251015.172955-r8
-  status: outdated
-  summary: Open source object storage server compatible with Amazon S3 (OpenRC init scripts)
-  maintainers:
-    - wanghao03@loongson.cn
-  licenses:
-    - AGPL-3.0-or-later
-  vulnerable: true
 - repo: alt_p11
   srcname: minio
   binnames:
@@ -306,6 +166,146 @@
     - AGPL-3.0
   categories:
     - System/Servers
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: community
+  srcname: minio
+  binname: minio
+  visiblename: minio
+  version: 0.20250524.170830
+  origversion: 0.20250524.170830-r5
+  status: outdated
+  summary: Open source object storage server compatible with Amazon S3
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - AGPL-3.0-or-later
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: community
+  srcname: minio
+  binname: minio-openrc
+  visiblename: minio-openrc
+  version: 0.20250524.170830
+  origversion: 0.20250524.170830-r5
+  status: outdated
+  summary: Open source object storage server compatible with Amazon S3 (OpenRC init scripts)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - AGPL-3.0-or-later
+  vulnerable: true
+- repo: alpine_3_23
+  subrepo: community
+  srcname: minio
+  binname: minio
+  visiblename: minio
+  version: 0.20251015.172955
+  origversion: 0.20251015.172955-r6
+  status: outdated
+  summary: Open source object storage server compatible with Amazon S3
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - AGPL-3.0-or-later
+  vulnerable: true
+- repo: alpine_3_23
+  subrepo: community
+  srcname: minio
+  binname: minio-openrc
+  visiblename: minio-openrc
+  version: 0.20251015.172955
+  origversion: 0.20251015.172955-r6
+  status: outdated
+  summary: Open source object storage server compatible with Amazon S3 (OpenRC init scripts)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - AGPL-3.0-or-later
+  vulnerable: true
+- repo: alpine_3_24
+  subrepo: community
+  srcname: minio
+  binname: minio
+  visiblename: minio
+  version: 0.20251015.172955
+  origversion: 0.20251015.172955-r8
+  status: outdated
+  summary: Open source object storage server compatible with Amazon S3
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - AGPL-3.0-or-later
+  vulnerable: true
+- repo: alpine_3_24
+  subrepo: community
+  srcname: minio
+  binname: minio-openrc
+  visiblename: minio-openrc
+  version: 0.20251015.172955
+  origversion: 0.20251015.172955-r8
+  status: outdated
+  summary: Open source object storage server compatible with Amazon S3 (OpenRC init scripts)
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - AGPL-3.0-or-later
+  vulnerable: true
+- repo: alpine_3_25
+  subrepo: community
+  srcname: minio
+  binname: minio
+  visiblename: minio
+  version: 0.20251015.172955
+  origversion: 0.20251015.172955-r8
+  status: outdated
+  summary: Open source object storage server compatible with Amazon S3
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - AGPL-3.0-or-later
+  vulnerable: true
+- repo: alpine_3_25
+  subrepo: community
+  srcname: minio
+  binname: minio-openrc
+  visiblename: minio-openrc
+  version: 0.20251015.172955
+  origversion: 0.20251015.172955-r8
+  status: outdated
+  summary: Open source object storage server compatible with Amazon S3 (OpenRC init scripts)
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - AGPL-3.0-or-later
+  vulnerable: true
+- repo: alpine_edge
+  subrepo: community
+  srcname: minio
+  binname: minio
+  visiblename: minio
+  version: 0.20251015.172955
+  origversion: 0.20251015.172955-r8
+  status: outdated
+  summary: Open source object storage server compatible with Amazon S3
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - AGPL-3.0-or-later
+  vulnerable: true
+- repo: alpine_edge
+  subrepo: community
+  srcname: minio
+  binname: minio-openrc
+  visiblename: minio-openrc
+  version: 0.20251015.172955
+  origversion: 0.20251015.172955-r8
+  status: outdated
+  summary: Open source object storage server compatible with Amazon S3 (OpenRC init scripts)
+  maintainers:
+    - wanghao03@loongson.cn
+  licenses:
+    - AGPL-3.0-or-later
   vulnerable: true
 - repo: altsisyphus
   srcname: minio
@@ -334,6 +334,18 @@
   summary: Object storage server compatible with Amazon S3
   maintainers:
     - fallback-mnt-aur@repology
+  licenses:
+    - AGPL-3.0-or-later
+  vulnerable: true
+- repo: artix
+  subrepo: world
+  srcname: minio
+  binname: minio
+  visiblename: minio
+  version: 2025.10.15
+  origversion: 2025.10.15-1
+  status: incorrect
+  summary: Object storage server compatible with Amazon S3
   licenses:
     - AGPL-3.0-or-later
   vulnerable: true
@@ -429,18 +441,6 @@
   summary: An S3-compatible object storage server
   maintainers:
     - edolstra+nixpkgs@gmail.com
-    - pascal.bach@nextrem.ch
-  licenses:
-    - AGPL-3.0-or-later
-  vulnerable: true
-- repo: nix_stable_24_11
-  srcname: minio
-  visiblename: minio
-  version: 2024-09-22T00-33-43Z
-  origversion: null
-  status: outdated
-  summary: S3-compatible object storage server
-  maintainers:
     - pascal.bach@nextrem.ch
   licenses:
     - AGPL-3.0-or-later
@@ -603,20 +603,4 @@
     - arete74@gmail.com
   licenses:
     - Apache-2.0
-  vulnerable: true
-- repo: wikidata
-  srcname: Q28956397
-  visiblename: MinIO
-  version: 2025-06-13T11-33-47Z
-  origversion: null
-  status: outdated
-  summary: cloud storage server compatible with Amazon S3
-  vulnerable: true
-- repo: wikidata
-  srcname: Q28956397
-  visiblename: MinIO
-  version: release-1434511043
-  origversion: null
-  status: legacy
-  summary: cloud storage server compatible with Amazon S3
   vulnerable: true
