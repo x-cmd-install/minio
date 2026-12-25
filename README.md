@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 61,269 · **Forks**: 8,459 · **Open issues**: 7,884 · **Contributors**: 497
+- **Stars**: 61,270 · **Forks**: 8,463 · **Open issues**: 7,884 · **Contributors**: 497
 
 ## Totals (cumulative)
 
-- **Releases**: 521 · **Merged PRs**: 9882 · **Open PRs**: 34 · **Closed issues**: 7840 · **Open issues**: 44 · **Commits**: 12565
+- **Releases**: 521 · **Merged PRs**: 9882 · **Open PRs**: 33 · **Closed issues**: 7840 · **Open issues**: 44 · **Commits**: 12565
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-29 | 0 | 0 | 7 | 1 | 3 | 2 |
-| last720d | 2025-01-03 | 16 | 158 | 31 | 303 | 30 | 203 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-28 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-30 | 0 | 0 | 7 | 1 | 3 | 2 |
+| last720d | 2025-01-04 | 16 | 158 | 31 | 303 | 30 | 202 |
 
 ## Improve this data
 
@@ -74,4 +74,4 @@ Install metadata for minio lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:39:17Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:46:46Z._
